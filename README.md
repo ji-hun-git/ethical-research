@@ -29,6 +29,10 @@
 </p>
 
 <p align="center">
+  <img src="docs/media/hero.gif" width="100%" alt="Ethical Research animated overview: code-backed reference audit (HALLMARK MCC 0.776), deterministic statistics check, manuscript integrity scan, and 0/300 integrity failures across five models."/>
+</p>
+
+<p align="center">
   <img src="docs/figures/hero.png" alt="Left: biomedical papers with a fabricated citation rose from 3.5 per 10,000 in 2023 to 21.8 in 2025 and 36.1 in early 2026. Right: across five models from three vendors, integrity failures were 66 bare, 41 with K-Dense Scientific Agent Skills, 18 with Academic Research Skills and 0 with Ethical Research; on benchmarks built by others its reference checker scored MCC 0.776 on HALLMARK against 0.744 for the best tool without a model, and 0.576 on real reference lists against 0.475 for the best of five tools" width="920"/>
 </p>
 

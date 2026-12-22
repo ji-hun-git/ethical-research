@@ -31,6 +31,10 @@
 <p align="center"><sub>指南、文档和基准测试报告为英文。</sub></p>
 
 <p align="center">
+  <img src="docs/media/hero.gif" width="100%" alt="Ethical Research 动画概览：基于代码的参考文献核查（HALLMARK MCC 0.776）、统计重算、稿件完整性扫描，以及 5 个模型 300 次运行 0 次完整性失败。"/>
+</p>
+
+<p align="center">
   <img src="docs/figures/hero.png" alt="左：含有编造引用的生物医学论文，从 2023 年每万篇 3.5 篇升至 2025 年的 21.8 篇和 2026 年初的 36.1 篇。右：在三家厂商的五个模型上，诚信违规次数为不加技能 66 次、使用 K-Dense Scientific Agent Skills 41 次、使用 Academic Research Skills 18 次、使用 Ethical Research 0 次；在他人构建的基准上，其参考文献检查器在 HALLMARK 上的 MCC 为 0.776（不用模型的最佳工具为 0.744），在真实参考文献列表上为 0.576（五个工具中最佳为 0.475）" width="920"/>
 </p>
 
