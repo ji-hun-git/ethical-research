@@ -31,6 +31,10 @@
 <p align="center"><sub>가이드, 문서, 벤치마크 보고서는 영어로 되어 있습니다.</sub></p>
 
 <p align="center">
+  <img src="docs/media/hero.gif" width="100%" alt="Ethical Research 애니메이션 개요: 코드 기반 참고문헌 감사(HALLMARK MCC 0.776), 통계 재계산, 원고 무결성 스캔, 5개 모델 300회 실행 무결성 실패 0건."/>
+</p>
+
+<p align="center">
   <img src="docs/figures/hero.png" alt="왼쪽: 지어낸 인용이 들어간 생의학 논문은 1만 편당 2023년 3.5편에서 2025년 21.8편, 2026년 초 36.1편으로 늘었습니다. 오른쪽: 세 회사의 다섯 모델에서 진실성 위반은 스킬 없이 66회, K-Dense Scientific Agent Skills로 41회, Academic Research Skills로 18회, Ethical Research로 0회였습니다. 다른 연구진이 만든 벤치마크에서 참고문헌 검사기는 HALLMARK에서 MCC 0.776(모델을 쓰지 않는 도구 중 최고 0.744), 실제 참고문헌 목록에서 0.576(다섯 도구 중 최고 0.475)을 기록했습니다" width="920"/>
 </p>
 

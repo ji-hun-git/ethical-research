@@ -31,6 +31,10 @@
 <p align="center"><sub>ガイド、ドキュメント、ベンチマークのレポートは英語です。</sub></p>
 
 <p align="center">
+  <img src="docs/media/hero.gif" width="100%" alt="Ethical Research アニメーション概要：コードによる参考文献検証（HALLMARK MCC 0.776）、統計再計算、原稿整合性スキャン、5モデル300回実行で整合性違反0件。"/>
+</p>
+
+<p align="center">
   <img src="docs/figures/hero.png" alt="左：捏造された引用を含む生物医学論文は、1 万本あたり 2023 年の 3.5 本から 2025 年に 21.8 本、2026 年初めに 36.1 本へ増えました。右：3 社の 5 モデルで、研究公正上の違反はスキルなしで 66 回、K-Dense Scientific Agent Skills ありで 41 回、Academic Research Skills ありで 18 回、Ethical Research ありで 0 回でした。他者が作ったベンチマークでは、参考文献チェッカーは HALLMARK で MCC 0.776（モデルを使わない最良のツールは 0.744）、実際の参考文献リストで 0.576（5 つのツールの最良は 0.475）でした" width="920"/>
 </p>
 
