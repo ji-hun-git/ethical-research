@@ -32,6 +32,12 @@
   <img src="docs/figures/hero.png" alt="Left: biomedical papers with a fabricated citation rose from 3.5 per 10,000 in 2023 to 21.8 in 2025 and 36.1 in early 2026. Right: across five models from three vendors, integrity failures were 66 bare, 41 with K-Dense Scientific Agent Skills, 18 with Academic Research Skills and 0 with Ethical Research; on benchmarks built by others its reference checker scored MCC 0.776 on HALLMARK against 0.744 for the best tool without a model, and 0.576 on real reference lists against 0.475 for the best of five tools" width="920"/>
 </p>
 
+<p align="center">
+  <img src="docs/media/demo.gif" width="100%" alt="Terminal recording of Ethical Research's checks: a statistics check, a reference check that flags a reference the cited paper does not match, and an integrity scan of a manuscript that flags tortured phrases, possible undisclosed AI text, a placeholder and a strong claim."/>
+</p>
+
+<p align="center"><sub>Recorded terminal run: the statistics, reference and integrity checks on example inputs.</sub></p>
+
 ## The problem is getting worse
 
 - **Fabricated references are reaching print, faster each year.** In biomedical papers they rose from 1 in 2,828 papers in 2023 to 1 in 277 in early 2026 ([Topaz et al., 2026](https://doi.org/10.1016/S0140-6736(26)00603-3)). At least 146,932 hallucinated citations appeared across four preprint and paper archives in 2025 alone ([Zhao et al., 2026](https://arxiv.org/abs/2605.07723)).
