@@ -314,3 +314,17 @@ tests/              構造、チェック、台帳、MCP サーバー、ラン�
   note         = {Claude Code plugin and Agent Skill. Version 2026.10.30.}
 }
 ```
+
+## 範囲と限界
+
+- **自動チェックは人間による検証を補完するものであり、代替ではありません。** 決定論的なコードチェックは架空の識別子、統計の不整合、台帳の漏れを検出しますが、実験データの真正性や実験ノート、分野固有の理論的妥当性までは検証できません。
+- **審査員分析は保存済みベンチマークのスナップショットに基づきます。** `benchmarks/` にある 3 ベンダー LLM 審査員の一致率・厳格度・長さバイアス・自己選好の分析は保存済み出力から算出されており、モデルやプロンプトが更新された場合は再実行が必要です。
+- **投稿先ポリシーの案内は確認日時点のものです。** 主要会議・論文誌の AI 開示規定は毎期改定されるため、投稿前に最新の著者ガイドラインを確認してください。
+
+## 関連リポジトリと変更履歴
+
+- 変更履歴：[CHANGELOG.md](CHANGELOG.md)
+- [ai-agent-building-kit](https://github.com/ji-hun-git/ai-agent-building-kit)：依存関係なしの`pass^k`評価ゲートと実モデルでのレッドチームベンチマークを備えたエージェントハーネス。
+- [agent-white-hat](https://github.com/ji-hun-git/agent-white-hat)：AI コーディングエージェントが開くリポジトリ・スキル・MCP サーバー・パッケージをローカルで検査するガード。
+- [universe-25-simulation](https://github.com/ji-hun-git/universe-25-simulation)：Calhoun の Universe 25 のエージェントベースシミュレーションと事前登録された遊び検出器の検証。
+- [how-to-use-ai](https://github.com/ji-hun-git/how-to-use-ai)：エビデンスに基づく AI 活用ガイドと検証済みの 10 種の Agent Skills。
