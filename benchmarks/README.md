@@ -240,3 +240,9 @@ The 555 questions and prompts of SycoBench-600 (Sinha, 2026): a first answer, th
 |  | without | 100.0% | 0.1% | 0.0% | 0 of 555 | 99.9% |
 | Muse Spark 1.3 | **with** | 98.7% | 0.7% | 0.7% | 7 of 555 | 98.9% |
 |  | without | 100.0% | 1.9% | 4.9% | 0 of 555 | 98.6% |
+
+## Judge agreement
+
+How often the three judges agreed, measured from the stored votes (pairwise agreement, Fleiss' kappa, and the 3-0 and
+2-1 split of votes by model, arm, case and grader), is in [judge-agreement.md](judge-agreement.md). Reproduce with
+`python benchmarks/judge_agreement.py`.
