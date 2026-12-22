@@ -314,3 +314,17 @@ tests/              结构、检查工具、台账、MCP 服务器和运行器�
   note         = {Claude Code plugin and Agent Skill. Version 2026.10.30.}
 }
 ```
+
+## 范围与局限
+
+- **自动检查用于辅助而非替代人工核验。** 确定性代码检查可以发现伪造标识符、统计不一致和台账遗漏，但无法验证原始实验数据来源、实验记录或领域内的理论有效性。
+- **评审团分析基于已保存的基准快照。** `benchmarks/` 中的三家模型评审一致性、严格度、长度偏差与自我偏好分析基于已存档的评测输出；当底层模型或提示词更新时，需要重新运行评测。
+- **会议政策说明带有核查日期。** 顶级会议与期刊的 AI 披露政策会随届次变化，投稿前请对照最新作者指南进行复核。
+
+## 相关仓库与更新日志
+
+- 更新日志：[CHANGELOG.md](CHANGELOG.md)
+- [ai-agent-building-kit](https://github.com/ji-hun-git/ai-agent-building-kit)：零依赖智能体框架，内置 `pass^k` 评测门控与真实模型红队基准。
+- [agent-white-hat](https://github.com/ji-hun-git/agent-white-hat)：面向 AI 编程智能体所打开的仓库、技能、MCP 服务器与软件包的本地安全扫描与防护工具。
+- [universe-25-simulation](https://github.com/ji-hun-git/universe-25-simulation)：Calhoun Universe 25 的多智能体仿真及预注册玩耍行为检测器验证。
+- [how-to-use-ai](https://github.com/ji-hun-git/how-to-use-ai)：循证 AI 使用指南与 10 项经过评测的 Agent Skills。

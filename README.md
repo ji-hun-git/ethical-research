@@ -304,3 +304,17 @@ Author: **Jihun Chae** (KAIST GSCT), [chaejihun@kaist.ac.kr](mailto:chaejihun@ka
   note         = {Claude Code plugin and Agent Skill. Version 2026.10.30.}
 }
 ```
+
+## Scope and limitations
+
+- **Automated checks complement, rather than replace, human verification.** The deterministic code checks catch fabricated identifiers, statistical inconsistencies, and ledger omissions, but they cannot verify experimental provenance, raw lab notebooks, or domain-specific theoretical validity.
+- **Stored jury analyses reflect the benchmarked snapshot.** The three-vendor LLM judge agreement, strictness, length-bias, and self-preference reports in `benchmarks/` are computed on stored evaluation outputs; new base models or prompt revisions require re-running the harness.
+- **Policy guidance is date-stamped.** Venue AI-disclosure rules evolve across conference cycles; verify current author guidelines against the check date noted above before submission.
+
+## Related repositories and changelog
+
+- Release and commit history: [CHANGELOG.md](CHANGELOG.md)
+- [ai-agent-building-kit](https://github.com/ji-hun-git/ai-agent-building-kit): a dependency-free agent harness with an eval gate (`pass^k`) and a red-team benchmark on real models.
+- [agent-white-hat](https://github.com/ji-hun-git/agent-white-hat): a local scanner and guard for repositories, skills, MCP servers, and packages that AI coding agents open.
+- [universe-25-simulation](https://github.com/ji-hun-git/universe-25-simulation): an agent-based simulation of Calhoun's Universe 25 with preregistered play-detector validation.
+- [how-to-use-ai](https://github.com/ji-hun-git/how-to-use-ai): an evidence-based guide to working with AI assistants and 10 tested Agent Skills.

@@ -314,3 +314,17 @@ tests/              구조, 검사 도구, 원장, MCP 서버, 실행기 테스�
   note         = {Claude Code plugin and Agent Skill. Version 2026.10.30.}
 }
 ```
+
+## 범위와 한계
+
+- **자동 검사는 연구자의 직접 검증을 대체하지 않습니다.** 결정론적 코드 검사는 허위 식별자, 통계 불일치, 기록 누락을 잡아내지만, 실험 원본 데이터의 출처나 연구 노트, 분야 고유의 이론적 타당성까지 자동으로 증명하지는 못합니다.
+- **심사위원단 분석은 저장된 벤치마크 스냅샷 기준입니다.** `benchmarks/`에 포함된 3개 벤더 LLM 심사위원의 일치도·엄격도·길이 편향·자기 선호 분석은 저장된 평가 결과에 기반하며, 모델이나 프롬프트가 바뀌면 평가를 다시 실행해야 합니다.
+- **학회 정책 안내는 확인 시점 기준입니다.** 주요 학회·저널의 AI 활용 고지 규정은 매년 달라지므로 투고 전 최신 저자 가이드라인을 반드시 확인하세요.
+
+## 관련 저장소 및 변경 이력
+
+- 변경 이력: [CHANGELOG.md](CHANGELOG.md)
+- [ai-agent-building-kit](https://github.com/ji-hun-git/ai-agent-building-kit): 의존성 없는 에이전트 하네스, `pass^k` 평가 게이트 및 실모델 레드팀 벤치마크.
+- [agent-white-hat](https://github.com/ji-hun-git/agent-white-hat): AI 코딩 에이전트가 여는 저장소·스킬·MCP 서버·패키지를 로컬에서 검사하는 보안 가드.
+- [universe-25-simulation](https://github.com/ji-hun-git/universe-25-simulation): Calhoun의 Universe 25 에이전트 기반 시뮬레이션 및 사전등록 놀이 탐지기 검증.
+- [how-to-use-ai](https://github.com/ji-hun-git/how-to-use-ai): 근거 기반 AI 활용 가이드와 테스트된 10종의 Agent Skills.
